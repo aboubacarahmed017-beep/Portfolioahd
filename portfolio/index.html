@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ahmed Aboubacar — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:wght@400;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <span class="loader-text">AA</span>
+      <div class="loader-bar"><div class="loader-progress"></div></div>
+    </div>
+  </div>
+
+  <!-- CURSOR CUSTOM -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <a href="#home" class="nav-brand">
+      <!-- Remplace MON_LOGO.png par le nom de ton fichier logo -->
+      <img src="../Logo AHD.png" alt="Logo Ahmed Aboubacar" class="nav-logo-img" />
+    </a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about"     data-label="01">À propos</a></li>
+      <li><a href="#cv"        data-label="02">CV</a></li>
+      <li><a href="#portfolio" data-label="03">Portfolio</a></li>
+      <li><a href="#contact"   data-label="04">Contact</a></li>
+    </ul>
+
+    <div class="nav-right">
+      <a href="#contact" class="nav-cta">Travaillons ensemble</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MENU MOBILE OVERLAY -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about"     data-num="01">À propos</a></li>
+      <li><a href="#cv"        data-num="02">CV</a></li>
+      <li><a href="#portfolio" data-num="03">Portfolio</a></li>
+      <li><a href="#contact"   data-num="04">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <!-- Remplace src par ton image de fond -->
+      <img src="../12446b881c98647175be5526bd0fa356.jpg" alt="" class="hero-bg-img" />
+      <div class="hero-noise"></div>
+    </div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow">Bienvenue sur mon portfolio</p>
+      <h1 class="hero-name">
+        <span class="line-wrap"><span class="line">Ahmed</span></span>
+        <span class="line-wrap"><span class="line">Aboubacar</span></span>
+      </h1>
+      <p class="hero-sub">Étudiant en Télécommunication &amp; Informatique</p>
+      <div class="hero-actions">
+        <a href="#cv" class="btn btn-primary">Voir mon CV</a>
+        <a href="#contact" class="btn btn-ghost">Me contacter</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"><div class="scroll-dot"></div></div>
+    </div>
+  </section>
+
+  <!-- ========== À PROPOS ========== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-label">
+        <span class="label-num">01</span>
+        <span class="label-text">À propos de moi</span>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-img-col reveal">
+          <div class="img-frame">
+            <!-- Remplace src par ta photo de profil -->
+            <img src="../Site web/5.jpg" alt="Ahmed Aboubacar" class="about-img" />
+          </div>
+          <div class="about-badge">
+            <span class="badge-year">2026</span>
+            <span class="badge-desc">En formation</span>
+          </div>
+        </div>
+
+        <div class="about-text-col reveal">
+          <h2 class="section-heading">Curieux, rigoureux<br />et passionné de tech.</h2>
+          <p class="about-para">
+            Étudiant à l'École Supérieure de Communication Électronique et de la Poste,
+            spécialisé en télécommunications et informatique. Je construis des compétences
+            solides en réseaux, systèmes informatiques et communication numérique.
+          </p>
+          <p class="about-para">
+            Mon objectif : mettre mon savoir-faire au service de projets ambitieux et
+            contribuer activement à l'évolution du secteur des télécommunications.
+          </p>
+          <div class="skills-grid">
+            <div class="skill-item"><span>Réseaux</span></div>
+            <div class="skill-item"><span>HTML / CSS</span></div>
+            <div class="skill-item"><span>Langage C</span></div>
+            <div class="skill-item"><span>WordPress</span></div>
+            <div class="skill-item"><span>Photoshop</span></div>
+            <div class="skill-item"><span>Algorithmique</span></div>
+            <div class="skill-item"><span>Bases de données</span></div>
+            <div class="skill-item"><span>Infographie</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CV ========== -->
+  <section class="cv-section" id="cv">
+    <div class="container">
+      <div class="section-label">
+        <span class="label-num">02</span>
+        <span class="label-text">Mon CV</span>
+      </div>
+
+      <div class="cv-intro reveal">
+        <div class="cv-photo-wrap">
+          <!-- Remplace src par ta photo CV -->
+          <img src="../Site web/5.jpg" alt="Ahmed Aboubacar" class="cv-photo" />
+        </div>
+        <h2 class="section-heading">Parcours &amp; Expériences</h2>
+      </div>
+
+      <div class="timeline-grid">
+        <!-- COLONNE FORMATION -->
+        <div class="timeline-col reveal">
+          <h3 class="timeline-col-title">Formation</h3>
+
+          <div class="timeline-item">
+            <div class="tl-dot"></div>
+            <div class="tl-body">
+              <time class="tl-year">2025 — 2026</time>
+              <h4 class="tl-title">Licence 2 — Télécommunication &amp; Informatique</h4>
+              <p class="tl-school">École Supérieure de Communication Électronique et de la Poste</p>
+              <ul class="tl-list">
+                <li>Systèmes informatiques et réseaux avancés</li>
+                <li>Programmation et algorithmique avancée</li>
+                <li>Systèmes d'exploitation</li>
+                <li>Développement d'applications</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="tl-dot"></div>
+            <div class="tl-body">
+              <time class="tl-year">2024 — 2025</time>
+              <h4 class="tl-title">Licence 1 — Télécommunication &amp; Informatique</h4>
+              <p class="tl-school">École Supérieure de Communication Électronique et de la Poste</p>
+              <ul class="tl-list">
+                <li>Bases en informatique et réseaux</li>
+                <li>Introduction à l'algorithmique et à la programmation</li>
+                <li>Développement web — HTML, CSS</li>
+                <li>Initiation aux bases de données</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- COLONNE EXPÉRIENCE -->
+        <div class="timeline-col reveal">
+          <h3 class="timeline-col-title">Expérience</h3>
+
+          <div class="timeline-item">
+            <div class="tl-dot"></div>
+            <div class="tl-body">
+              <time class="tl-year">2025 — 2026</time>
+              <h4 class="tl-title">Développement &amp; Rédaction Web</h4>
+              <p class="tl-school">Projets académiques &amp; cursuice.com</p>
+              <ul class="tl-list">
+                <li>Applications Access et mini-programmes multi-langages</li>
+                <li>Publication d'articles sur WordPress</li>
+                <li>Rédaction et gestion de contenu web</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="tl-dot"></div>
+            <div class="tl-body">
+              <time class="tl-year">2024 — 2025</time>
+              <h4 class="tl-title">Développement Web &amp; Programmation</h4>
+              <p class="tl-school">Projets scolaires</p>
+              <ul class="tl-list">
+                <li>Sites web complets en HTML/CSS/javascript</li>
+                <li>Programmes en langage C</li>
+                <li>WordPress</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="tl-dot"></div>
+            <div class="tl-body">
+              <time class="tl-year">Infographie</time>
+              <h4 class="tl-title">Design Graphique &amp; Multimédia</h4>
+              <ul class="tl-list">
+                <li>Visuels pour sites web et réseaux sociaux</li>
+                <li>Bannières et illustrations — Photoshop</li>
+                <li>Mise en page de documents et présentations</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Image section infographie -->
+      <div class="cv-feature-img reveal">
+        <!-- Remplace src par ton image infographie -->
+        <img src="../Site web/5.jpg" alt="Infographie" />
+        <div class="feature-caption">Design &amp; Infographie</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PORTFOLIO ========== -->
+  <section class="portfolio-section" id="portfolio">
+    <div class="container">
+      <div class="section-label">
+        <span class="label-num">03</span>
+        <span class="label-text">Portfolio</span>
+      </div>
+
+      <h2 class="section-heading reveal">Mes réalisations.</h2>
+
+      <div class="portfolio-grid">
+
+        <!-- PROJET 1 -->
+        <div class="p-card reveal" data-index="01">
+          <div class="p-card-img">
+            <img src="../Capture d'écran 2026-06-22 002303.png" alt="Cursuice.com" />
+            <div class="p-card-overlay"></div>
+            <span class="p-card-num">01</span>
+          </div>
+          <div class="p-card-info">
+            <span class="p-tag">Administration · Gestion de contenu</span>
+            <h4>Administrateur — Cursuice.com</h4>
+            <p>Gestion complète de Cursuice.com, plateforme de partage de connaissances. Responsable de la publication, modération et optimisation du contenu.</p>
+            <ul class="p-list">
+              <li>Gestion administrative du site et des utilisateurs</li>
+              <li>Publication et modération de contenu</li>
+              <li>Optimisation de l'expérience utilisateur</li>
+              <li>Coordination avec les éditeurs et contributeurs</li>
+            </ul>
+            <div class="p-card-footer">
+              <span class="p-link-disabled">Site temporairement indisponible</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- PROJET 2 -->
+        <div class="p-card reveal" data-index="02">
+          <div class="p-card-img">
+            <img src="../Capture d'écran 2026-06-22 002647.png" alt="Éditeur Cursuice" />
+            <div class="p-card-overlay"></div>
+            <span class="p-card-num">02</span>
+          </div>
+          <div class="p-card-info">
+            <span class="p-tag">Rédaction · WordPress</span>
+            <h4>Éditeur — Cursuice.com</h4>
+            <p>Création et publication d'articles sur des sujets variés en télécommunications et informatique. Rédaction de contenus pédagogiques pour la communauté.</p>
+            <ul class="p-list">
+              <li>Rédaction d'articles spécialisés en télécommunications</li>
+              <li>Création de contenu pédagogique de qualité</li>
+              <li>Engagement avec la communauté des lecteurs</li>
+              <li>Articles toujours visibles et consultables sur le site</li>
+            </ul>
+            <div class="p-card-footer">
+              <span class="p-link-disabled">Articles temporairement indisponibles</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- PROJET 3 -->
+        <div class="p-card reveal" data-index="03">
+          <div class="p-card-img">
+            <img src="../Capture d'écran 2026-06-21 235618.png" alt="TCC ESCEP-Niger" />
+            <div class="p-card-overlay"></div>
+            <span class="p-card-num">03</span>
+          </div>
+          <div class="p-card-info">
+            <span class="p-tag">Logistique · Événementiel</span>
+            <h4>Responsable Logistique — TCC ESCEP-Niger</h4>
+            <p>Responsable logistique du TCC à l'ESCEP-Niger. Organisation et coordination de formations, conférences et événements professionnels.</p>
+            <ul class="p-list">
+              <li>Organisation de multiples formations et ateliers</li>
+              <li>Coordination d'événements professionnels et académiques</li>
+              <li>Gestion de la logistique et des ressources</li>
+              <li>Promotion des télécommunications et de l'innovation</li>
+            </ul>
+            <div class="p-card-footer">
+              <a href="https://tcc.hyver.org/c/ecole-superieure-des-communications-electroniques-et-de-la-poste-escep" target="_blank" rel="noopener" class="p-link-btn">
+                Voir la page TCC
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <div class="section-label">
+        <span class="label-num">04</span>
+        <span class="label-text">Contact</span>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-left reveal">
+          <h2 class="section-heading">Travaillons<br />ensemble.</h2>
+          <p class="contact-sub">
+            Vous avez un projet, une opportunité ou une question ?
+            N'hésitez pas à me contacter.
+          </p>
+          <div class="contact-info">
+            <div class="contact-info-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              <a href="mailto:aboubacarahmed017@gmail.com">aboubacarahmed017@gmail.com</a>
+            </div>
+            <div class="contact-info-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              <span>Niamey/Niger</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" onsubmit="handleSubmit(event)" action="https://formsubmit.co/aboubacarahmed017@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="Nouveau message depuis votre portfolio" />
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="hidden" name="_template" value="table" />
+          <div class="field-wrap">
+            <input type="text" id="name" name="name" placeholder=" " required />
+            <label for="name">Votre nom</label>
+            <div class="field-line"></div>
+          </div>
+          <div class="field-wrap">
+            <input type="email" id="email" name="email" placeholder=" " required />
+            <label for="email">Votre email</label>
+            <div class="field-line"></div>
+          </div>
+          <div class="field-wrap">
+            <textarea id="message" name="message" placeholder=" " rows="4" required></textarea>
+            <label for="message">Votre message</label>
+            <div class="field-line"></div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-submit">
+            <span>Envoyer le message</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="footer-brand">Ahmed Aboubacar</span>
+      <span class="footer-copy">© 2026 — Tous droits réservés</span>
+      <a href="#home" class="footer-top" aria-label="Retour en haut">↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
